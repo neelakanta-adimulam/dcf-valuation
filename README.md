@@ -1,10 +1,10 @@
-# india-dcf-valuation
+# dcf-valuation
 
 Discounted cash flow valuation for Indian listed companies: DCF, reverse DCF, sensitivity grids, scenarios and peer multiples, in plain Python.
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-5a8cf2.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-F5A524.svg)](LICENSE)
-[![CI](https://github.com/neelakanta-adimulam/india-dcf-valuation/actions/workflows/ci.yml/badge.svg)](https://github.com/neelakanta-adimulam/india-dcf-valuation/actions/workflows/ci.yml)
+[![CI](https://github.com/neelakanta-adimulam/dcf-valuation/actions/workflows/ci.yml/badge.svg)](https://github.com/neelakanta-adimulam/dcf-valuation/actions/workflows/ci.yml)
 [![tests: pytest](https://img.shields.io/badge/tests-pytest-2eb961.svg)](tests/)
 
 ![Value bridge building from PV of free cash flow to value per share](assets/hero.gif)
@@ -24,8 +24,8 @@ Discounted cash flow valuation for Indian listed companies: DCF, reverse DCF, se
 ## Quick start
 
 ```bash
-git clone https://github.com/neelakanta-adimulam/india-dcf-valuation
-cd india-dcf-valuation
+git clone https://github.com/neelakanta-adimulam/dcf-valuation
+cd dcf-valuation
 pip install -e .
 ```
 
@@ -163,7 +163,7 @@ the constant revenue growth $g^*$ such that $V(g^*) = P$, or the terminal EBIT m
 ## Project layout
 
 ```text
-india-dcf-valuation/
+dcf-valuation/
 ├── src/indiadcf/
 │   ├── inputs.py        # DCFInputs / WACCInputs dataclasses, YAML loader
 │   ├── wacc.py          # CAPM, after-tax cost of debt, WACC
