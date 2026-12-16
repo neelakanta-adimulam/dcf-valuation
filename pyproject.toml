@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "indiadcf"
+version = "0.1.0"
+description = "Discounted cash flow valuation for Indian listed companies: DCF, reverse DCF, sensitivity grids, scenarios and peer multiples, in plain Python."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Neelakanta Adimulam" }]
+requires-python = ">=3.10"
+keywords = ["dcf", "valuation", "equity research", "india", "finance", "wacc"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "pyyaml>=6.0",
+    "pillow>=10.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[project.urls]
+Homepage = "https://github.com/neelakanta-adimulam/india-dcf-valuation"
+Author = "https://neelakanta.in"
+
+[project.scripts]
+indiadcf = "indiadcf.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

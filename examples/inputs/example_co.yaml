@@ -1,0 +1,50 @@
+# Example Co (illustrative)
+# ------------------------------------------------------------------
+# An invented mid-cap Indian manufacturer. Every number below is made up
+# to look plausible. It is NOT any real company's data.
+# Money is in INR crore. Shares are in crore, so per-share values come out in rupees.
+
+company: "Example Co (illustrative)"
+currency: "INR crore"
+
+base_revenue: 12000          # last full year (FY0) revenue
+forecast_years: 5
+revenue_growth: [0.15, 0.14, 0.12, 0.11, 0.10]
+ebit_margin:    [0.155, 0.16, 0.165, 0.17, 0.17]
+
+# 25.17% = India's new-regime corporate tax (22% base + 10% surcharge + 4% cess).
+tax_rate: 0.2517
+da_pct_revenue: 0.040        # depreciation & amortisation, % of revenue
+capex_pct_revenue: 0.055     # capital expenditure, % of revenue
+nwc_pct_revenue_change: 0.15 # extra working capital per rupee of new revenue
+
+cash: 1400
+debt: 2600
+minority_interest: 180
+shares_outstanding: 45.0     # crore shares
+share_price: 520.0           # rupees, invented
+
+wacc:
+  risk_free_rate: 0.070        # 10y government bond yield, roughly
+  equity_risk_premium: 0.060   # India equity risk premium (an assumption, not data)
+  beta: 1.00
+  pre_tax_cost_of_debt: 0.090
+  target_debt_weight: 0.15     # D / (D + E)
+
+terminal_method: gordon      # or exit_multiple
+terminal_growth: 0.050       # nominal INR growth forever
+exit_ev_ebitda: 9.0
+mid_year: true
+
+scenarios:
+  bear:
+    revenue_growth_shift: -0.03
+    ebit_margin_shift: -0.020
+    terminal_growth: 0.045
+    beta: 1.10
+  base: {}
+  bull:
+    revenue_growth_shift: 0.02
+    ebit_margin_shift: 0.015
+    terminal_growth: 0.055
+    beta: 0.95
